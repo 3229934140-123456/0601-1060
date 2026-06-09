@@ -1,0 +1,45 @@
+{
+  "scene_name": "main-stage",
+  "scene_type": "stage",
+  "display_name": null,
+  "category": "keynote",
+  "description": null,
+  "copyright": "©2026 MediaLab",
+  "audience_entry": null,
+  "pack_time": "2026-06-09T19:05:01.505403",
+  "files": [
+    {
+      "name": "audio.mp3",
+      "path": "stage\\main-stage\\audio.mp3",
+      "size": 8500,
+      "type": "audio",
+      "copyright": "©2026 MediaLab",
+      "checksum": null
+    },
+    {
+      "name": "model.glb",
+      "path": "stage\\main-stage\\model.glb",
+      "size": 17000,
+      "type": "model",
+      "copyright": "©2026 MediaLab",
+      "checksum": null
+    },
+    {
+      "name": "thumbnail.png",
+      "path": "stage\\main-stage\\thumbnail.png",
+      "size": 1700,
+      "type": "image",
+      "copyright": "©2026 MediaLab",
+      "checksum": null
+    },
+    {
+      "name": "description.md",
+      "path": "stage\\main-stage\\description.md",
+      "size": 51,
+      "type": "document",
+      "copyright": null,
+      "checksum": null
+    }
+  ],
+  "total_size": 27251
+}

@@ -1,0 +1,70 @@
+{
+  "project_name": "2026元宇宙科技展",
+  "version": "1.0.0",
+  "event_date": "2026-06-15",
+  "organizer": "未来科技有限公司",
+  "scenes": {
+    "ai-hall": {
+      "name": "ai-hall",
+      "scene_type": "exhibition",
+      "category": "tech",
+      "display_name": null,
+      "description": null,
+      "resources": [
+        {
+          "filename": "model.glb",
+          "filepath": "exhibition\\ai-hall\\model.glb",
+          "file_size": 0,
+          "file_type": "model",
+          "copyright": "©2026 TechCorp",
+          "notes": null
+        },
+        {
+          "filename": "thumbnail.png",
+          "filepath": "exhibition\\ai-hall\\thumbnail.png",
+          "file_size": 0,
+          "file_type": "image",
+          "copyright": "©2026 TechCorp",
+          "notes": null
+        }
+      ],
+      "copyright": "©2026 TechCorp",
+      "audience_entry": null
+    },
+    "main-stage": {
+      "name": "main-stage",
+      "scene_type": "stage",
+      "category": "keynote",
+      "display_name": null,
+      "description": null,
+      "resources": [
+        {
+          "filename": "audio.mp3",
+          "filepath": "stage\\main-stage\\audio.mp3",
+          "file_size": 8500,
+          "file_type": "audio",
+          "copyright": "©2026 MediaLab",
+          "notes": null
+        },
+        {
+          "filename": "model.glb",
+          "filepath": "stage\\main-stage\\model.glb",
+          "file_size": 17000,
+          "file_type": "model",
+          "copyright": "©2026 MediaLab",
+          "notes": null
+        },
+        {
+          "filename": "thumbnail.png",
+          "filepath": "stage\\main-stage\\thumbnail.png",
+          "file_size": 1700,
+          "file_type": "image",
+          "copyright": "©2026 MediaLab",
+          "notes": null
+        }
+      ],
+      "copyright": "©2026 MediaLab",
+      "audience_entry": null
+    }
+  }
+}

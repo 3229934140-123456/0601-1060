@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "metaverse-scene-tool"
+version = "1.0.0"
+description = "元宇宙场景资源命令行工具 - 用于虚拟活动资源的本地整理、检查和打包"
+requires-python = ">=3.8"
+dependencies = [
+    "click>=8.0.0",
+]
+
+[project.scripts]
+mst = "metaverse_tool.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["metaverse_tool*"]

@@ -1,0 +1,37 @@
+{
+  "scene_name": "ai-hall",
+  "scene_type": "exhibition",
+  "display_name": null,
+  "category": "tech",
+  "description": null,
+  "copyright": "©2026 TechCorp",
+  "audience_entry": null,
+  "pack_time": "2026-06-09T19:05:01.501237",
+  "files": [
+    {
+      "name": "model.glb",
+      "path": "exhibition\\ai-hall\\model.glb",
+      "size": 0,
+      "type": "model",
+      "copyright": "©2026 TechCorp",
+      "checksum": null
+    },
+    {
+      "name": "thumbnail.png",
+      "path": "exhibition\\ai-hall\\thumbnail.png",
+      "size": 0,
+      "type": "image",
+      "copyright": "©2026 TechCorp",
+      "checksum": null
+    },
+    {
+      "name": "description.md",
+      "path": "exhibition\\ai-hall\\description.md",
+      "size": 48,
+      "type": "document",
+      "copyright": null,
+      "checksum": null
+    }
+  ],
+  "total_size": 48
+}
